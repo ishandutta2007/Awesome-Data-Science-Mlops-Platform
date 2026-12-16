@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Data-Science-Mlops-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Science-Mlops-Platform?style=flat-square" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Data-Science-Mlops-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Science-Mlops-Platform?style=flat-square" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Data-Science-Mlops-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -61,81 +61,81 @@ The global **MLOps & Data Science Platform** market is estimated at **$3.3B–$5
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Hugging Face Transformers](https://github.com/huggingface/transformers)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/transformers?style=social&color=white)](https://github.com/huggingface/transformers/stargazers)  
+- **[Hugging Face Transformers](https://github.com/huggingface/transformers)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/transformers?style=social&color=white)](https://github.com/huggingface/transformers/stargazers)  
   State-of-the-art open-source library for machine learning, providing standardized model architectures, tokenizers, and training/inference utilities for text, vision, audio, and multimodal foundation models.
 
-- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   High-throughput, memory-efficient open-source LLM inference and serving engine utilizing PagedAttention and continuous batching for production generative AI deployments.
 
-- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
   Industry-standard open-source platform to programmatically author, schedule, and monitor complex data engineering and ML training workflows as directed acyclic graphs (DAGs).
 
-- **[Ray (Ray Train, Ray Tune & Ray Serve)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray (Ray Train, Ray Tune & Ray Serve)](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Unified open-source distributed compute framework for scaling Python workloads, multi-node deep learning training, hyperparameter tuning, and low-latency model serving.
 
-- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   The industry-standard open-source MLOps platform for managing the end-to-end ML and GenAI lifecycle—featuring experiment tracking, reproducible projects, Model Registry, and LLM evaluation/tracing.
 
-- **[Prefect](https://github.com/prefecthq/prefect)** [![GitHub stars](https://img.shields.io/github/stars/prefecthq/prefect?style=social&color=white)](https://github.com/prefecthq/prefect/stargazers)  
+- **[Prefect](https://github.com/prefecthq/prefect)** [![GitHub_Stars](https://img.shields.io/github/stars/prefecthq/prefect?style=social&color=white)](https://github.com/prefecthq/prefect/stargazers)  
   Modern Python workflow orchestration framework for building, observing, and reacting to resilient data and ML pipelines across local and cloud environments.
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive, pure-Python notebook environment designed for reproducible data science, interactive exploration, and Git-friendly version control.
 
-- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Cloud-native, asset-centric orchestrator for data and ML pipelines with built-in lineage, type checking, and local-to-production testing.
 
-- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Git-native ML experiment and data versioning tool tracking large datasets, model checkpoints, and reproducible DAG pipelines alongside source code without bloating Git repositories.
 
-- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Cloud-native, Kubernetes-based machine learning platform providing multi-user Jupyter/RStudio notebooks, Kubeflow Pipelines, Katib hyperparameter tuning, and distributed training operators.
 
-- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
   Extensible web-based interactive development environment for notebooks, code, and data with real-time collaboration and rich extension support.
 
-- **[Optuna](https://github.com/optuna/optuna)** [![GitHub stars](https://img.shields.io/github/stars/optuna/optuna?style=social&color=white)](https://github.com/optuna/optuna/stargazers)  
+- **[Optuna](https://github.com/optuna/optuna)** [![GitHub_Stars](https://img.shields.io/github/stars/optuna/optuna?style=social&color=white)](https://github.com/optuna/optuna/stargazers)  
   Automatic hyperparameter optimization framework written in Python featuring define-by-run search spaces, efficient pruning algorithms, and parallel distributed study execution.
 
-- **[NVIDIA Triton Inference Server](https://github.com/triton-inference-server/server)** [![GitHub stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
+- **[NVIDIA Triton Inference Server](https://github.com/triton-inference-server/server)** [![GitHub_Stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
   High-performance open-source inference serving software maximizing GPU/CPU utilization with dynamic batching, concurrent model execution, and TensorRT/ONNX/PyTorch backends.
 
-- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub_Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
   Open-source Python framework for creating reproducible, maintainable, and modular data science code using software engineering best practices.
 
-- **[Metaflow (Netflix)](https://github.com/Netflix/metaflow)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
+- **[Metaflow (Netflix)](https://github.com/Netflix/metaflow)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/metaflow?style=social&color=white)](https://github.com/Netflix/metaflow/stargazers)  
   Human-centric data science and MLOps framework simplifying local-to-cloud execution, automatic artifact versioning, and elastic GPU scaling for Python and R workflows.
 
-- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[BentoML](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Unified open-source model serving and AI inference framework packaging ML models and multimodal pipelines into production-ready, high-throughput Docker containers and APIs.
 
-- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub_Stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
   Open-source ML and LLM observability toolkit generating interactive dashboards and automated test suites for data drift, target drift, and production model performance degradation.
 
-- **[Flyte (Union.ai)](https://github.com/flyteorg/flyte)** [![GitHub stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+- **[Flyte (Union.ai)](https://github.com/flyteorg/flyte)** [![GitHub_Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
   Scalable, Kubernetes-native workflow and ML orchestration platform featuring strongly typed Python tasks, isolated container execution, smart caching, and full data lineage.
 
-- **[Feast](https://github.com/feast-dev/feast)** [![GitHub stars](https://img.shields.io/github/stars/feast-dev/feast?style=social&color=white)](https://github.com/feast-dev/feast/stargazers)  
+- **[Feast](https://github.com/feast-dev/feast)** [![GitHub_Stars](https://img.shields.io/github/stars/feast-dev/feast?style=social&color=white)](https://github.com/feast-dev/feast/stargazers)  
   Leading open-source Feature Store bridging offline data warehouses and online low-latency key-value stores (Redis/Valkey, DynamoDB) to eliminate training-serving feature skew.
 
-- **[ClearML](https://github.com/clearml/clearml)** [![GitHub stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
+- **[ClearML](https://github.com/clearml/clearml)** [![GitHub_Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
   Unified open-source MLOps suite combining an experiment manager, remote GPU agent orchestrator, dataset versioning, and automated ML pipeline execution with minimal code changes.
 
-- **[KServe](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[KServe](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   Standardized, Kubernetes-native serverless ML inference platform supporting autoscaling (scale-to-zero), canary rollouts, explainability, and multi-framework model serving.
 
-- **[Aim](https://github.com/aimhubio/aim)** [![GitHub stars](https://img.shields.io/github/stars/aimhubio/aim?style=social&color=white)](https://github.com/aimhubio/aim/stargazers)  
+- **[Aim](https://github.com/aimhubio/aim)** [![GitHub_Stars](https://img.shields.io/github/stars/aimhubio/aim?style=social&color=white)](https://github.com/aimhubio/aim/stargazers)  
   Fast, open-source AI metadata and experiment comparison UI engineered to log, query, and visualize thousands of high-dimensional training runs, metrics, and system logs.
 
-- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub_Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
   Extensible, stack-agnostic open-source MLOps framework standardizing reproducible ML and LLM pipelines across local workstations, cloud orchestrators, artifact stores, and model deployers.
 
-- **[Seldon Core](https://github.com/SeldonIO/seldon-core)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
+- **[Seldon Core](https://github.com/SeldonIO/seldon-core)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
   Open-source platform to deploy, scale, and monitor machine learning models on Kubernetes with advanced traffic routing, A/B testing, and explainability.
 
-- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub_Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
   Opinionated, open-source cloud data science platform deploying collaborative JupyterHub, Dask Gateway, Argo Workflows, Keycloak SSO, and `conda-store` on Kubernetes.
 
 ---
