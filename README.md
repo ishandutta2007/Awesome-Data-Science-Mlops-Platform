@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Mosaic AI & Data Intelligence Platform](https://databricks.com)**  
-
-  Unified cloud data and AI platform integrating collaborative notebooks, managed MLflow, Unity Catalog model governance, Feature Engineering, distributed GPU training, and Mosaic AI Model Serving.
-
-
-
-- **[Amazon SageMaker AI](https://amazon.com)**  
-
-  Comprehensive cloud machine learning platform offering SageMaker Studio IDEs, automated MLOps pipelines, distributed training clusters, Feature Store, and multi-model inference endpoints.
-
-
-
-- **[Google Cloud Vertex AI](https://google.com)**  
-
-  Unified AI development platform combining Colab Enterprise, Vertex AI Pipelines, Model Registry, Feature Store, AutoML, and Gemini/open-model serving on TPU and GPU infrastructure.
-
-
-
-- **[Weights & Biases (W&B)](https://wandb.ai)**  
-
-  Leading AI developer platform providing experiment tracking, hyperparameter sweeps, dataset/model artifact versioning, W&B Weave LLM tracing, and collaborative reports.
-
-
-
-- **[Oracle Cloud Infrastructure (OCI) Data Science](https://oracle.com)**  
-
-  Managed cloud platform for data science teams featuring Accelerated Data Science (ADS) SDKs, collaborative notebook sessions, automated pipelines, and scalable model deployment.
-
-
-
-- **[Domino Data Lab](https://domino.ai)**  
-
-  Enterprise AI and MLOps platform centralizing multi-cloud GPU compute orchestration, reproducible Docker/Conda environments, model monitoring, and regulatory governance.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative enterprise AI platform uniting visual data preparation flows, Python/R/SQL coding notebooks, AutoML, and governed MLOps deployment pipelines.
-
-
-
-- **[Comet](https://comet.com)**  
-
-  Enterprise ML experiment management, model registry, and LLM evaluation (`Opik`) platform enabling teams to track, compare, explain, and monitor models at scale.
-
-
-
-- **[ClearML Cloud](https://clear.ml)**  
-
-  Hosted end-to-end MLOps suite uniting experiment tracking, remote GPU worker orchestration, data versioning, pipeline automation, and model serving.
-
-
-
-- **[Valohai](https://valohai.com)**  
-
-  MLOps automation platform focused on reproducible container-based ML pipelines, automatic version lineage, and multi-cloud/on-prem compute orchestration.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon SageMaker AI](https://amazon.com)** | Comprehensive cloud machine learning platform offering SageMaker Studio IDEs, automated MLOps pipelines, distributed training clusters, Feature Store, and multi-model inference endpoints. | Pay-as-you-go starting at ~$0.05/hour (`ml.t3.medium` notebook instances); training & inference billed per-second/hour by instance type | **2-month Free Trial** (from first resource): 250 hrs/mo `ml.t3.medium` notebooks, 50 hrs/mo `m4.xlarge`/`m5.xlarge` training, 25 hrs/mo `ml.m5.4xlarge` Data Wrangler, 25 GB Feature Store | ~$638B+ annual revenue / ~$2.3T+ market cap (Amazon) |
+| **[Google Cloud Vertex AI](https://google.com)** | Unified AI development platform combining Colab Enterprise, Vertex AI Pipelines, Model Registry, Feature Store, AutoML, and Gemini/open-model serving on TPU and GPU infrastructure. | Pay-as-you-go starting per-million input/output tokens (Gemini models) or per node-hour for online prediction endpoints & custom training | **90-day Free Trial** with $300 GCP credits (note: general $300 trial credits exclude some Gemini/Vertex AI services); no permanent Vertex AI free tier (Google AI Studio offers a separate rate-limited free tier) | ~$350B+ annual revenue / ~$2.1T+ market cap (Alphabet/Google) |
+| **[Oracle Cloud Infrastructure (OCI) Data Science](https://oracle.com)** | Managed cloud platform for data science teams featuring Accelerated Data Science (ADS) SDKs, collaborative notebook sessions, automated pipelines, and scalable model deployment. | Pay-as-you-go with no platform license fee; billed per OCPU-hour / GPU-hour for active notebook sessions, jobs, and model deployments | **30-day Free Trial** with $300 in cloud credits (~4,700 hrs of experimentation); no permanent Always Free tier for managed OCI Data Science | ~$53B+ annual revenue / ~$450B+ market cap (Oracle) |
+| **[Databricks Mosaic AI & Data Intelligence Platform](https://databricks.com)** | Unified cloud data and AI platform integrating collaborative notebooks, managed MLflow, Unity Catalog model governance, Feature Engineering, distributed GPU training, and Mosaic AI Model Serving. | Pay-as-you-go DBU-hour model starting around $0.07–$0.35+ per DBU depending on workload & cloud tier | **Free Edition (Forever Free)**: serverless compute only, 1 `2X-Small` SQL warehouse, strict daily/monthly Fair Usage quotas; **14-day Business Free Trial** includes $400 in DBU credits | $190B valuation ($7B+ ARR) |
+| **[Dataiku](https://dataiku.com)** | Collaborative enterprise AI platform uniting visual data preparation flows, Python/R/SQL coding notebooks, AutoML, and governed MLOps deployment pipelines. | Enterprise quote-based (third-party estimates typically start at several thousand $/month) | **Free Edition (Forever Free, Self-Hosted)**: up to 3 users, excludes automation/deployment & enterprise governance; **14-day Cloud Free Trial**: up to 5 users, 4 CPUs / 32 GiB RAM, 1 active API service | $3.7B valuation ($350M+ ARR) |
+| **[Weights & Biases (W&B)](https://wandb.ai)** | Leading AI developer platform providing experiment tracking, hyperparameter sweeps, dataset/model artifact versioning, W&B Weave LLM tracing, and collaborative reports. | Pro Tier starts at **$60/month** (for small teams) | **Free Tier (Forever Free)**: up to 5 seats, 5 GB model/artifact storage/mo, 1 GB Weave LLM ingestion/mo, community support only (restricted to teams <50 employees) | ~$1.7B acquisition valuation by CoreWeave ($1.25B prior valuation) |
+| **[Domino Data Lab](https://domino.ai)** | Enterprise AI and MLOps platform centralizing multi-cloud GPU compute orchestration, reproducible Docker/Conda environments, model monitoring, and regulatory governance. | Annual enterprise contracts (marketplace listings indicate baseline platform commitments starting ~$50,000–$150,000+/year) | **No permanent free tier**; **14-day Free Trial** available via NVIDIA LaunchPad or sales-assisted PoC on pre-configured accelerated infrastructure | ~$320M–$583M est. valuation (~$43M–$83M est. ARR) |
+| **[Comet](https://comet.com)** | Enterprise ML experiment management, model registry, and LLM evaluation (`Opik`) platform enabling teams to track, compare, explain, and monitor models at scale. | Pro Tier starts at **$19/user/month** | **Free Tier (Forever Free)**: 1 user, 25,000 LLM/tracing spans/mo, 60-day data retention | ~$69.8M total funding (~$31M est. ARR) |
+| **[ClearML Cloud](https://clear.ml)** | Hosted end-to-end MLOps suite uniting experiment tracking, remote GPU worker orchestration, data versioning, pipeline automation, and model serving. | Pro Plan starts at **$15/user/month** + usage (up to 10 users) | **Community Free Tier (Forever Free)**: up to 3 users, 100 GB artifact storage, 1 GB metric events, 1M API calls/mo | ~$11M–$16M total funding (~$4.3M–$4.5M est. ARR) |
+| **[Valohai](https://valohai.com)** | MLOps automation platform focused on reproducible container-based ML pipelines, automatic version lineage, and multi-cloud/on-prem compute orchestration. | Per-user license starting around **$350/user/month** (unlimited projects, experiments, pipelines, and deployments) | **14-day Free Trial** (no permanent free tier): full core platform access with a limited allocation of complimentary serverless cloud compute | ~$10M–$17M est. valuation (~$3.4M est. ARR) |
 
 
 
